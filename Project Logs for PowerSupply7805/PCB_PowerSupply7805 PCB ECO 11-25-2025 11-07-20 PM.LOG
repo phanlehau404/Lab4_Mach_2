@@ -1,0 +1,14 @@
+Change Component Footprint: Designator=C2 Old Footprint=C 0805 New Footprint=CAP Ceramic/W300
+Change Component Footprint: Designator=C4 Old Footprint=C 0805 New Footprint=CAP Ceramic/W300
+Change Component Footprint: Designator=C1 Old Footprint=C SMD TAN 1206 (A) New Footprint=CYL/D.400/LS.200
+Change Component Footprint: Designator=C3 Old Footprint=C SMD TAN 1206 (A) New Footprint=CYL/D.400/LS.200
+Change Component Footprint: Designator=D1 Old Footprint=DO-35 (SOD27 ) New Footprint=DO-41
+Change Component Footprint: Designator=P1 Old Footprint=HDR/Header/2 New Footprint=HDR/Terminal/2
+Change Component Footprint: Designator=D2 Old Footprint=Led 0805 New Footprint=LED 5MM - RED
+Change Component Footprint: Designator=R1 Old Footprint=R 0805 New Footprint=R 1/4W/300
+Change Component Comment : Designator=R1 Old Comment=1k New Comment=R
+Change Component Comment : Designator=C2 Old Comment=104 New Comment=C
+Change Component Comment : Designator=C4 Old Comment=104 New Comment=C
+Change Component Comment : Designator=C1 Old Comment=1000uF New Comment=C
+Change Component Comment : Designator=C3 Old Comment=1000uF New Comment=C
+Change Component Designator: OldDesignator=U? NewDesignator=U1

@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=NetD?_1 Pin=D?-1
+Removed Pin From Net: NetName=GND Pin=D?-2
+Add Component: Footprint Not Found CONN/DC/PWR/5.0MM
+Add Component: Footprint Not Found Led 0805
+Add Component: Footprint Not Found HDR/Header/2
+Added Component: Designator=R1(RESC1609X50X30LL8T20)
+Add Pin To Net: Unknown Pin: Pin CON?-1
+Add Pin To Net: Unknown Pin: Pin CON?-2
+Added Pin To Net: NetName=NetCON?_1 Pin=D?-1
+Added Pin To Net: NetName=NetD?_1 Pin=D?-1
+Added Pin To Net: NetName=GND Pin=D?-2
+Added Pin To Net: NetName=NetD?_2 Pin=D?-2
+Add Pin To Net: Unknown Pin: Pin P?-1
+Add Pin To Net: Unknown Pin: Pin P?-2
+Add Class Member: Failed to add class member : Component CON? CON DC PWR
+Added Member To Class: ClassName=SCH_PowerSupply7805 Member=Component D? Diode
+Add Class Member: Failed to add class member : Component P? Header 2
+Add Class Member: Failed to add class member : Component R1 CRCW060310K0FKEA

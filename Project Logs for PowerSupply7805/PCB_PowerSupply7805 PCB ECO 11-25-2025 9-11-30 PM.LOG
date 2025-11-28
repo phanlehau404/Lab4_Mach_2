@@ -1,0 +1,16 @@
+Add Component: Footprint Not Found C 0805
+Add Component: Footprint Not Found C SMD TAN 1206 (A)
+Add Component: Footprint Not Found C SMD TAN 1206 (A)
+Add Component: Footprint Not Found C 0805
+Add Component: Footprint Not Found CONN/DC/PWR/5.0MM
+Add Component: Footprint Not Found DO-35 (SOD27 )
+Add Component: Footprint Not Found Led 0805
+Add Component: Footprint Not Found HDR/Header/2
+Added Component: Designator=R?(RESC1609X50X30LL8T20)
+Add Component: Footprint Not Found TO-92
+Added Net: Name=+5
+Added Net: Name=GND
+Added Net: Name=NetC?_1
+Added Net: Name=NetCON?_1
+Added Net: Name=NetD?_1
+Added Class: Name=SCH_PowerSupply7805

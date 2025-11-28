@@ -1,0 +1,41 @@
+Add Component: Footprint Not Found C SMD TAN 1206 (A)
+Add Component: Footprint Not Found C SMD TAN 1206 (A)
+Add Component: Footprint Not Found C 0805
+Add Component: Footprint Not Found C 0805
+Add Component: Footprint Not Found CONN/DC/PWR/5.0MM
+Add Component: Footprint Not Found DO-35 (SOD27 )
+Add Component: Footprint Not Found Led 0805
+Add Component: Footprint Not Found HDR/Header/2
+Added Component: Designator=R?(RESC1609X50X30LL8T20)
+Add Component: Footprint Not Found TO-92
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin CON?-1
+Add Pin To Net: Unknown Pin: Pin CON?-2
+Add Pin To Net: Unknown Pin: Pin D?-1
+Add Pin To Net: Unknown Pin: Pin D?-1
+Add Pin To Net: Unknown Pin: Pin D?-2
+Add Pin To Net: Unknown Pin: Pin D?-2
+Add Pin To Net: Unknown Pin: Pin P?-1
+Add Pin To Net: Unknown Pin: Pin P?-2
+Add Pin To Net: Unknown Pin: Pin R?-1
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Pin To Net: Unknown Pin: Pin U?-1
+Add Pin To Net: Unknown Pin: Pin U?-2
+Add Pin To Net: Unknown Pin: Pin U?-3
+Add Class Member: Failed to add class member : Component C? 1000uF
+Add Class Member: Failed to add class member : Component C? 1000uF
+Add Class Member: Failed to add class member : Component C? 104
+Add Class Member: Failed to add class member : Component C? 104
+Add Class Member: Failed to add class member : Component CON? CON DC PWR
+Add Class Member: Failed to add class member : Component D? Diode
+Add Class Member: Failed to add class member : Component D? Led
+Add Class Member: Failed to add class member : Component P? Header 2
+Add Class Member: Failed to add class member : Component R? 1k
+Add Class Member: Failed to add class member : Component U? 78xx
